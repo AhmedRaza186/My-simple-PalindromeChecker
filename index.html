@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Palindrome Project</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        body {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            color: #fff;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            letter-spacing: 6px;
+            margin-bottom: 40px;
+            animation: glow 3s ease-in-out infinite;
+        }
+
+        @keyframes glow {
+            50% {
+                text-shadow: 0 0 10px cyan, 0 0 20px cyan, 0 0 30px cyan;
+            }
+        }
+
+        .btn-container {
+            display: flex;
+            gap: 30px;
+        }
+
+        a button {
+            padding: 15px 30px;
+            border: 2px solid cyan;
+            border-radius: 30px;
+            background: transparent;
+            color: cyan;
+            font-size: 1.2rem;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        a button:hover {
+            background: cyan;
+            color: black;
+            box-shadow: 0 0 15px cyan, 0 0 30px cyan, 0 0 45px cyan;
+            transform: scale(1.1);
+        }
+
+        @media(max-width:500px) {
+            h1 {
+                font-size: 1.6rem;
+                letter-spacing: 3px;
+            }
+
+            .btn-container {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            a button {
+                font-size: 1rem;
+                padding: 12px 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Palindrome Checker</h1>
+    <div class="btn-container">
+        <a href="By built-in Methods/index.html"><button>By Built-in Methods</button></a>
+        <a href="By Loop/index.html"><button>By Loop</button></a>
+    </div>
+</body>
+
+</html>
