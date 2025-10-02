@@ -18,15 +18,17 @@ function palindromeChecker2() {
     }
 
     let palindromeText = document.getElementById("palindrometext");
-    palindromeText.innerHTML = result;
+    palindromeText.innerText = result;
 
-const chars = [...palindromeText.textContent].length;  
+    const chars = palindromeText.innerText.length;
 
     palindromeText.style.animation = "none";
-    palindromeText.offsetHeight; 
+    palindromeText.offsetHeight;
+    palindromeText.style.width = "fit-content";
 
-    palindromeText.style.setProperty("--chars", chars + "ch");
     palindromeText.style.animation = `typing 4s steps(${chars}, end) forwards, blink .7s step-end infinite`;
+    palindromeText.style.setProperty("--chars", chars + "ch");
 }
+
 
  
